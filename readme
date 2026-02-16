@@ -213,66 +213,7 @@ The applications supported three distinct modes of connecting to the smart home 
 
 - **Third-party integration:** Working with devices from different manufacturers highlighted the importance of abstraction layers and standardized protocols in IoT systems.
 
-## 🔧 Technical Implementation Details
 
-**REST API Endpoints (Estimated based on functionality):**
-```
-Authentication:
-- POST /api/auth/login
-- POST /api/auth/refresh-token
 
-Gateway Discovery:
-- GET /api/gateways/discover (local network scan)
-- POST /api/gateways/connect
-
-Device Management:
-- GET /api/devices (list all devices for user)
-- GET /api/devices/{id}/status
-- POST /api/devices/{id}/control (send ON/OFF, dim, etc.)
-- PUT /api/devices/{id}/settings
-
-Automation/Scenes:
-- GET /api/scenes
-- POST /api/scenes/{id}/activate
-
-Status Updates:
-- GET /api/devices/status (polling for real-time updates)
-- WebSocket /api/devices/stream (if real-time push was used)
-```
-
-**App Architecture (Flutter Example):**
-```
-lib/
-├── main.dart
-├── models/          # Device, Gateway, User data models
-├── services/        # API service, connection manager
-│   ├── api_service.dart
-│   ├── gateway_connection.dart
-│   └── device_controller.dart
-├── screens/         # UI screens
-│   ├── home_dashboard.dart
-│   ├── device_control.dart
-│   └── settings.dart
-├── widgets/         # Reusable UI components
-└── utils/           # Helpers, constants
-```
-
-## 🔗 Related Projects
-
-- [ISKCON Water Logistics Platform](https://github.com/Hrishikesh6187/ISKCON-Water-Logistics-Platform) - Another production Android app with backend integration
-- [Everclean Home Servicing](https://github.com/Hrishikesh6187/Everclean) - Full-stack platform with similar service-based architecture
-- [Research Publications](https://github.com/Hrishikesh6187) - IoT and digital twin systems work
-
-## 📖 Additional Context
-
-This smart home application was part of a broader internship focused on IoT systems and mobile development. The work involved:
-- Literature review of smart home security, IoT architecture, and healthcare monitoring systems
-- Analysis of existing platforms (OpenHAB, Home Assistant, qToggle)
-- Emphasis on user privacy, data security, and local-first control
-- Integration with energy-efficient systems and real-time monitoring
-
-For more details on the research and development process, see my publications on digital twin systems and IoT integration.
-
----
 
 **Questions about this project?** Feel free to reach out at hrishi.prahalad@gmail.com
